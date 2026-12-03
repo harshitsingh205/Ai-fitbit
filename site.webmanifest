@@ -1,0 +1,30 @@
+{
+  "name": "NutriFit AI - Body Weight, Activity & Diet Coach",
+  "short_name": "NutriFit AI",
+  "description": "Science-backed BMR/TDEE calorie calculator, Google Health-style step & burn tracker, workout planner, and AI diet coaching.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#064e3b",
+  "theme_color": "#16a34a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
