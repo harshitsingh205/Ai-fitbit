@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Account Approved — NutriFit AI</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#059669">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+            background: linear-gradient(160deg, #ecfdf5 0%, #f8fafc 55%, #f1f5f9 100%);
+            color: #0f172a;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .card {
+            width: 100%;
+            max-width: 440px;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 24px;
+            box-shadow: 0 20px 45px -15px rgba(15, 23, 42, 0.14);
+            overflow: hidden;
+            text-align: center;
+        }
+        .header {
+            background: linear-gradient(135deg, #064e3b 0%, #059669 100%);
+            padding: 28px 24px 24px;
+            color: #ffffff;
+        }
+        .brand-pill {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            border-radius: 999px;
+            padding: 5px 14px;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #d1fae5;
+            margin-bottom: 16px;
+        }
+        .icon-circle {
+            width: 68px;
+            height: 68px;
+            margin: 0 auto;
+            border-radius: 50%;
+            background: #ffffff;
+            color: #059669;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 25px -6px rgba(0, 0, 0, 0.22);
+        }
+        .icon-circle.warn {
+            color: #d97706;
+        }
+        .body {
+            padding: 28px 24px 26px;
+        }
+        .status-badge {
+            display: inline-block;
+            background: #dcfce7;
+            color: #166534;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 5px 12px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+        .status-badge.warn {
+            background: #fef3c7;
+            color: #92400e;
+        }
+        h1 {
+            font-size: 22px;
+            font-weight: 800;
+            line-height: 1.25;
+            color: #0f172a;
+            margin-bottom: 10px;
+        }
+        .desc {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #475569;
+            margin-bottom: 22px;
+        }
+        .info-box {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 12px 14px;
+            font-size: 12.5px;
+            line-height: 1.5;
+            color: #475569;
+            margin-bottom: 22px;
+            text-align: left;
+        }
+        .actions {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 13px 18px;
+            border-radius: 14px;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.12s ease, opacity 0.12s ease;
+        }
+        .btn:active {
+            transform: scale(0.985);
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #16a34a 0%, #059669 100%);
+            color: #ffffff;
+            box-shadow: 0 8px 20px -6px rgba(5, 150, 105, 0.5);
+        }
+        .btn-secondary {
+            background: #f1f5f9;
+            color: #0f172a;
+            border: 1px solid #e2e8f0;
+        }
+        .footer {
+            padding: 14px 24px 18px;
+            border-top: 1px solid #f1f5f9;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <main class="card">
+        <div class="header">
+            <div class="brand-pill">NutriFit AI</div>
+            <div id="status-icon" class="icon-circle" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 6L9 17l-5-5"></path>
+                </svg>
+            </div>
+        </div>
+
+        <div class="body">
+            <div id="status-badge" class="status-badge">Email Verified • Account Approved</div>
+            <h1 id="status-title">You&apos;re Approved!</h1>
+            <p id="status-desc" class="desc">
+                Your email address has been verified and your <strong>NutriFit AI</strong> account is now active. You can sign in and start using all features right away.
+            </p>
+
+            <div id="status-tip" class="info-box">
+                <strong>Using the Android app?</strong> Tap <em>Open NutriFit AI App</em> below (or return to the app) and sign in with your email and password.
+            </div>
+
+            <div class="actions">
+                <a id="open-app-btn" href="nutrifit://verified" class="btn btn-primary">
+                    Open NutriFit AI App
+                </a>
+                <a href="https://www.nutrifitai.live/" class="btn btn-secondary">
+                    Continue to Website
+                </a>
+            </div>
+        </div>
+
+        <div class="footer">
+            NutriFit AI &bull; www.nutrifitai.live
+        </div>
+    </main>
+
+    <script>
+        (function () {
+            const SUPABASE_URL = "https://hhjqznprzriqvjtklijg.supabase.co";
+            const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_ye4Kb5VvzYOskSK6whziow_lUjjIYnx";
+
+            const hashParams = new URLSearchParams(window.location.hash.replace(/^#/, ''));
+            const queryParams = new URLSearchParams(window.location.search);
+
+            const errorCode = hashParams.get('error_code') || queryParams.get('error_code') || '';
+            const errorName = hashParams.get('error') || queryParams.get('error') || '';
+            const errorDesc = hashParams.get('error_description') || queryParams.get('error_description') || '';
+
+            if (errorName || errorCode) {
+                const iconEl = document.getElementById('status-icon');
+                const badgeEl = document.getElementById('status-badge');
+                const titleEl = document.getElementById('status-title');
+                const descEl = document.getElementById('status-desc');
+                const tipEl = document.getElementById('status-tip');
+
+                iconEl.classList.add('warn');
+                iconEl.innerHTML = '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>';
+                badgeEl.classList.add('warn');
+                badgeEl.textContent = 'Link Used or Expired';
+                titleEl.textContent = 'Already Verified or Link Expired';
+                descEl.innerHTML = 'This verification link has already been used or has expired. If you already confirmed your email, your <strong>NutriFit AI</strong> account is ready — just sign in!';
+                tipEl.innerHTML = errorDesc
+                    ? '<strong>Details:</strong> ' + errorDesc.replace(/[<>]/g, '')
+                    : '<strong>Tip:</strong> Open NutriFit AI and sign in with your email and password, or create a new request if needed.';
+            }
+
+            try {
+                if (window.supabase && typeof window.supabase.createClient === 'function') {
+                    const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+                    client.auth.getSession().finally(function () {
+                        try {
+                            if (window.location.hash || window.location.search) {
+                                window.history.replaceState({}, document.title, window.location.pathname);
+                            }
+                        } catch (_e) {}
+                    });
+                }
+            } catch (_err) {}
+        })();
+    </script>
+</body>
+</html>
